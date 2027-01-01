@@ -28,27 +28,32 @@
   ],
   "downloads": {
     "xmb11nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/liquid_glass.crpack",
-      "versionCode": 100
+      "version": "1.0.3",
+      "file_name": "downloads/liquid_glass_11.crpack",
+      "versionCode": 103
     },
     "xmb11": {
-      "version": "1.0.0",
-      "file_name": "downloads/liquid_glass.crpack",
-      "versionCode": 100
+      "version": "1.0.3",
+      "file_name": "downloads/liquid_glass_11.crpack",
+      "versionCode": 103
     },
     "xmb10nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/liquid_glass-xmb10nfc.crpack",
-      "versionCode": 100
+      "version": "1.0.3",
+      "file_name": "downloads/liquid_glass_10.crpack",
+      "versionCode": 103
     },
     "xmb10": {
-      "version": "1.0.0",
-      "file_name": "downloads/liquid_glass-xmb10nfc.crpack",
-      "versionCode": 100
+      "version": "1.0.3",
+      "file_name": "downloads/liquid_glass_10.crpack",
+      "versionCode": 103
     }
   },
   "ext": {
+    "forceUpdate": {
+      "version": "1.0.3",
+      "strategy": "prompt",
+      "reason": "略微调整了小米手环11系列的图标大小并对小米手环10系列的清晰度略微提升"
+    },
     "bundledResources": {
       "required": [
         {
