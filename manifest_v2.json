@@ -3,7 +3,7 @@
     "id": "liquid_glass",
     "restype": "res_pack",
     "name": "液态玻璃",
-    "description": "# 液态玻璃\n\n将原控制中心里的图标按钮换成液态玻璃图标。\n建议搭配Corona内置的控制中心背景模糊功能使用，效果更佳！",
+    "description": "# 液态玻璃\n\n将原控制中心里的图标按钮换成液态玻璃图标。\n建议搭配Corona内置的控制中心背景模糊功能使用，效果更佳！\n\n小米手环10系列暂未实际测试，理论可行",
     "preview": [
       "media/preview-01-overview.png",
       "media/preview-02-page.png",
@@ -35,6 +35,16 @@
     "xmb11": {
       "version": "1.0.0",
       "file_name": "downloads/liquid_glass.crpack",
+      "versionCode": 100
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/liquid_glass-xmb10nfc.crpack",
+      "versionCode": 100
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/liquid_glass-xmb10nfc.crpack",
       "versionCode": 100
     }
   },
